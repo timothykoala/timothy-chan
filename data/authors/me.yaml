@@ -13,7 +13,7 @@ postnominals:
 status:
   icon: "☕️"
 role: "Scientist - Biotech Editor"
-bio: "Timothy En Haw Chan is a scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Expertise in information curation, data analysis and synthesis idea. Passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. He lived in Malaysia, Taiwan, Germany and traveled to more than 60 countries. Other than research, he is a contributing writer/columnist and science outreach educator."
+bio: "Timothy En Haw Chan is a scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Expertise in information curation, data analysis and synthesis idea. Passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. He lived in Malaysia, Taiwan, Germany, US and traveled to more than 60 countries. Other than research, he is a contributing writer/columnist and science outreach educator."
 affiliations:
   - name: "Max Planck Insitute of Immunobiology and Epigenetics"
     url: "https://www.ie-freiburg.mpg.de/5170857/chan"
@@ -48,7 +48,7 @@ education:
   - degree: "PhD Biology"
     institution: "Max Planck IMPRS-IEM PhD Program & University of Freiburg, Germany"
     start: "2018-09-01"
-    end: "2026-03-31"
+    end: "2026-11-20"
     summary: "Thesis on contribution of mixed lineage leukemias (MLLs) histone methyltransferase complex in TGF-beta signaling. Supervised by Prof Dr Marc Timmers."
     button:
       text: "Read Info"
