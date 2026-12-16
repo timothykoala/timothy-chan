@@ -44,11 +44,11 @@ sections:
       text: |-
         Elucidating interplays between external stimulus to epigenetics modulation.
 
-        Cells transmit extracellular information from the membrane to the nucleus which involves using cell-surface receptors and signaling pathways. By utilizing growth factor signaling pathways, gene expression can be controlled via the extracellular environment, but the involvement of chromatin regulators is largely unknown.
+        Cells transmit extracellular information from the membrane to the nucleus which involves using cell-surface receptors and signaling pathways. By utilizing extracellular ligands such as growth factor and hormone signaling pathways, gene expression can be controlled via the extracellular environment, but the involvement of chromatin regulation is largely unknown.
 
-        My work focus on uncovering the contribution of mixed lineage leukemias (MLLs) histone methyltransferase complex in cell signaling regulation via stimulus induce methlytransferase recruitment. While cancers have a high frequency of somatic alterations on chromatin regulators and growth factor signaling pathways, affecting the regulate interactions of epigenetics regulation in cell signaling events. By understanding the mechanism of stimulus induce methlytransferase recruitment, which may lead to potential new therapeutic targets.
+        My previous work focus on uncovering the contribution of mixed lineage leukemias (MLLs) histone methyltransferase complex in cell signaling regulation via stimulus induce methlytransferase recruitment. While cancers have a high frequency of somatic alterations on chromatin regulators and growth factor signaling pathways, affecting the regulate interactions of epigenetics regulation in cell signaling events. By understanding the mechanism of stimulus induce epigenetic modifier recruitment, which may lead to potential new therapeutic targets.
 
-        Recently, I am exploring the effects of histone methyltransferase on the tumor immune microenvironment.
+        Currently, I am exploring the lineage plasticity in cancer and searching for new therapeutic strategies for prostate cancer.
     design:
       columns: '1'
   - block: collection
