@@ -76,16 +76,14 @@ education:
     <br>· First Place Winner, Annual Research Poster Contest and Undergraduate Academic Excellence Award (Ranked top 5% in class 6 out of 8 semesters).</br>"
 experience:
    - role: "Research Fellow"
-    org: "Dana-Farber Cancer Institute, Harvard Medical School"
+    org: "Dana Farber Cancer Institute, Harvard Medical School"
     start: "2026-10-05"
-    end: 
     summary: "
     <br>· Working on functional analysis of epigenetic factor in control cancer lineage plasticity by multi-omics integration. </br>
     <br>· Studying new therapeutic strategies for prostate cancer.</br>"
    - role: "Scientific Advisor"
     org: "Oncology Village, iGEM"
     start: "2026-07-01"
-    end: 
     summary: "
     <br>· Advising cancer research topic with related domain knowledge for international Genetic Engineered Machine competition's teams.</br>"    
   - role: "IMPRS PhD Researcher"
