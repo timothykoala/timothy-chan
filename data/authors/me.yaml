@@ -12,13 +12,13 @@ postnominals:
   - "PhD"
 status:
   icon: "☕️"
-role: "Scientist - Biotech Editor"
-bio: "Timothy En Haw Chan is a scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Expertise in information curation, data analysis and synthesis idea. Passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. He lived in Malaysia, Taiwan, Germany, US and traveled to more than 60 countries. Other than research, he is a contributing writer/columnist and science outreach educator."
+role: "Scientist - Research Fellow"
+bio: "I am Timothy En Haw Chan. A scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Research Fellow at Myles Brown lab, Dana-Farber Cancer Institute, Harvard Medical School. I did my PhD in the lab of Marc Timmers at the German Cancer Research Center (DKFZ) and the University of Freiburg, affiliated with the International Max Planck Research School (IMPRS-IEM), where I studied the role of histone methyltransferases in TGF-beta signaling. Expertise in information curation, data analysis and synthesis idea. Passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. I lived in Malaysia, Taiwan, Germany, US and traveled to more than 60 countries. Other than research, I am a contributing writer/columnist and science outreach educator."
 affiliations:
-  - name: "Max Planck Insitute of Immunobiology and Epigenetics"
-    url: "https://www.ie-freiburg.mpg.de/5170857/chan"
-  - name: "German Cancer Research Center DKFZ"
-    url: "https://dktk.dkfz.de/en/research/dktk-researchers/timmers-group/"
+  - name: "Dana-Farber Cancer Institute"
+    url: "https://www.dana-farber.org/"
+  - name: "Harvard Medical School"
+    url: "https://hms.harvard.edu/"
 links:
   - icon: "at-symbol"
     url: "mailto:timothykoala@gmail.com"
@@ -49,10 +49,10 @@ education:
     institution: "Max Planck IMPRS-IEM PhD Program & University of Freiburg, Germany"
     start: "2018-09-01"
     end: "2026-11-20"
-    summary: "Thesis on contribution of mixed lineage leukemias (MLLs) histone methyltransferase complex in TGF-beta signaling. Supervised by Prof Dr Marc Timmers."
+    summary: "PhD thesis on contribution of mixed lineage leukemias (MLLs) histone methyltransferase complex in TGF-beta signaling. Supervised by Prof Dr Marc Timmers."
     button:
       text: "Read Info"
-      url: "https://www.ie-freiburg.mpg.de/5170857/chan"
+      url: "https://www.ie-freiburg.mpg.de/6180037/2026_12_10_IMPRS_news_Timothy_EN1"
       icon: ""
   - degree: "MS Biomedical Sciences"
     institution: "Chang Gung University, Taiwan"
@@ -75,12 +75,25 @@ education:
     <br>· Worked on gene expression profiling and R in genomics core lab, Molecular Medicine Research Center, supervised by Prof. Hua-Chien Chen PhD.</br>
     <br>· First Place Winner, Annual Research Poster Contest and Undergraduate Academic Excellence Award (Ranked top 5% in class 6 out of 8 semesters).</br>"
 experience:
+   - role: "Research Fellow"
+    org: "Dana-Farber Cancer Institute, Harvard Medical School"
+    start: "2026-10-05"
+    end: 
+    summary: "
+    <br>· Working on functional analysis of epigenetic factor in control cancer lineage plasticity by multi-omics integration. </br>
+    <br>· Studying new therapeutic strategies for prostate cancer. </br>"
+   - role: "Scientific Advisor"
+    org: "Oncology Village, iGEM"
+    start: "2026-07-01"
+    end: 
+    summary: "
+    <br>· Advising cancer research topic with related domain knowledge for international Genetic Engineered Machine competition's teams.</br>"    
   - role: "IMPRS PhD Researcher"
     org: "German Cancer Consortium DKTK, German Cancer Research Center DKFZ, Germany"
     start: "2019-01-01"
     end: "2025-12-30"
     summary: "
-    <br>· Working on functional analysis of epigenetic factor in control of cancer cell signaling by multi-omics integration. </br>
+    <br>· Worked on functional analysis of epigenetic factor in control of cancer cell signaling by multi-omics integration. </br>
     <br>· Experienced with CRISPR editing, epigenetics, transcriptional experiments and data analysis, including RNA-Seq, CUT&RUN, CUT&Tag, ChIP-seq, ATAC-seq, Hi-C. </br>
     <br>· Implementing and optimizing CRISPR editing and RNA-seq data analysis workflow for the lab.</br>"
   - role: "Reviewer"
