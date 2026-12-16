@@ -1,5 +1,5 @@
 ---
-title: 'COVID-19 vaccine update: vaccine effectiveness, SARS-CoV-2 variants, boosters, adverse effects, and immune correlates of protection.'
+title: 'COVID-19 vaccine update: vaccine effectiveness, SARS-CoV-2 variants, boosters, adverse effects, and immune correlates of protection'
 
 # Authors
 # If you created a profile for a user (e.g. the default `me` user), write the username (folder name) here
