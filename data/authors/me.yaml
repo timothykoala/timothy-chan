@@ -13,7 +13,7 @@ postnominals:
 status:
   icon: "☕️"
 role: "Scientist - Research Fellow"
-bio: "I am Timothy En Haw Chan. A scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Research Fellow at Myles Brown lab, Dana-Farber Cancer Institute, Harvard Medical School. I did my PhD in the lab of Marc Timmers at the German Cancer Research Center (DKFZ) and the University of Freiburg, affiliated with the International Max Planck Research School (IMPRS-IEM), where I studied the role of histone methyltransferases in TGF-beta signaling. Expertise in information curation, data analysis and synthesis idea. Passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. I lived in Malaysia, Taiwan, Germany, US and traveled to more than 60 countries. Other than research, I am a contributing writer/columnist and science outreach educator."
+bio: "I am Timothy En Haw Chan. A scientist working on understanding epigenetics regulation in cancer and cell signaling, focuses on the interplay of external stimulus to cellular epigenetic regulation. Research Fellow at Myles Brown lab, Dana-Farber Cancer Institute, Harvard Medical School. I did my PhD in the lab of Marc Timmers at the German Cancer Research Center (DKFZ) and the University of Freiburg, affiliated with the Max Plank Institute of Immunobiology and Epigenetics, where I studied the role of histone methyltransferases in TGF-beta signaling. I am passionate to summarize discoveries, biotech industry development and communicating science in biomedical field. I lived in Malaysia, Taiwan, Germany, US and traveled to more than 60 countries. Other than research, I am a contributing writer/columnist and science outreach educator."
 affiliations:
   - name: "Dana-Farber Cancer Institute"
     url: "https://www.dana-farber.org/"
@@ -76,7 +76,7 @@ education:
     <br>· First Place Winner, Annual Research Poster Contest and Undergraduate Academic Excellence Award (Ranked top 5% in class 6 out of 8 semesters).</br>"
 experience:
   - role: "Research Fellow"
-    org: "Dana Farber Cancer Institute, Harvard Medical School"
+    org: "Dana-Farber Cancer Institute, Harvard Medical School"
     start: "2026-10-05"
     summary: "
     <br>· Working on functional analysis of epigenetic factor in control cancer lineage plasticity by multi-omics integration. </br>
@@ -89,7 +89,7 @@ experience:
   - role: "IMPRS PhD Researcher"
     org: "German Cancer Consortium DKTK, German Cancer Research Center DKFZ, Germany"
     start: "2019-01-01"
-    end: "2025-12-30"
+    end: "2026-03-31"
     summary: "
     <br>· Worked on functional analysis of epigenetic factor in control of cancer cell signaling by multi-omics integration. </br>
     <br>· Experienced with CRISPR editing, epigenetics, transcriptional experiments and data analysis, including RNA-Seq, CUT&RUN, CUT&Tag, ChIP-seq, ATAC-seq, Hi-C. </br>
