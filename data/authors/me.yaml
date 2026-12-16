@@ -75,13 +75,13 @@ education:
     <br>· Worked on gene expression profiling and R in genomics core lab, Molecular Medicine Research Center, supervised by Prof. Hua-Chien Chen PhD.</br>
     <br>· First Place Winner, Annual Research Poster Contest and Undergraduate Academic Excellence Award (Ranked top 5% in class 6 out of 8 semesters).</br>"
 experience:
-   - role: "Research Fellow"
+  - role: "Research Fellow"
     org: "Dana Farber Cancer Institute, Harvard Medical School"
     start: "2026-10-05"
     summary: "
     <br>· Working on functional analysis of epigenetic factor in control cancer lineage plasticity by multi-omics integration. </br>
     <br>· Studying new therapeutic strategies for prostate cancer.</br>"
-   - role: "Scientific Advisor"
+  - role: "Scientific Advisor"
     org: "Oncology Village, iGEM"
     start: "2026-07-01"
     summary: "
