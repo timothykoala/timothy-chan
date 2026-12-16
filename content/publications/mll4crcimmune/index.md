@@ -18,7 +18,8 @@ summary: Correlation analysis of KMT2D loss-of-function mutations are associated
 tags:
   - MLL4
   - KMT2D
-  - Immune Checkpoint
+  - Immune checkpoint inhibitor
+  - Colorectal cancer
   - Biomarker  
 featured: false
 hugoblox:
@@ -30,7 +31,7 @@ links:
   - type: source
     url: "https://doi.org/10.64898/2026.07.31.742076"
 image:
-  caption: "Image credit: [**Unsplash**](Timothy En Haw Chan)"
+  caption: "Image credit: Timothy En Haw Chan"
   focal_point: ""
   preview_only: false
 draft: false
