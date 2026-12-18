@@ -16,6 +16,6 @@ tags:
  - PhD Defense
 featured: true
 image: ""
-links: {}
+links: https://www.ie-freiburg.mpg.de/6180037/2026_12_10_IMPRS_news_Timothy_EN1
 
 ---
