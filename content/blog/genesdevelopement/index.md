@@ -1,5 +1,5 @@
 ---
-title: "Our work selected on Genes and Developement July 2027 issue cover page"
+title: "Our work selected on Genes and Developement July 2026 issue cover page"
 summary: "TGF-β induced MLL4 recruitment as a runner on the treadmill of chromatin"
 date: 2026-07-01
 draft: false
@@ -16,8 +16,7 @@ authors:
   - me
 
 tags:
-  - Genes and Development
-  - Journal Cover
+  - Discovery
 
 content_meta:
   trending: false
