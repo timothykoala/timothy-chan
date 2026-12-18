@@ -1,5 +1,5 @@
 ---
-title: PhD Defense
+title: Timothy En Haw Chan's PhD Defense
 date: 2026-11-20T13:00:32.000Z
 event_name: talks
 event_url:
@@ -14,6 +14,8 @@ authors:
   - me
 tags:
  - PhD Defense
+ - IMPRS-EBM
 featured: true
-links: https://www.ie-freiburg.mpg.de/6180037/2026_12_10_IMPRS_news_Timothy_EN1
+image: ""
+links: {}
 ---
