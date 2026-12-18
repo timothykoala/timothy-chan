@@ -29,6 +29,8 @@ hugoblox:
 links:
   - type: pdf
     url: "https://www.biorxiv.org/content/10.64898/2026.06.30.735541v1.full.pdf"
+  - type: source
+    url: "https://doi.org/10.64898/2026.06.30.735541"
 image:
   caption: "Image credit: [Md Saiful Islam]"
   focal_point: ""
